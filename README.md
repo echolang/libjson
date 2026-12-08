@@ -28,7 +28,7 @@ If some of the pieces here are new (`guard`, `Value`, the `??` after `asStr`), d
 From your project directory:
 
 ```bash
-epm add echolang/libjson --git https://github.com/echolang/libjson --range ^0.1
+epm add echolang/libjson
 ```
 
 That writes a `#[requires:]` line and vendors the sources. Nothing to link. Echo sees the `json` namespace as soon as the module loads.
