@@ -15,6 +15,9 @@
 
 namespace json;
 
+// atomic: one value is often read on several threads at once (a server's shared specs and
+// config), and each of them retains and releases its boxes
+#[atomic]
 class Items
 {
     private array<Value> $vals;
@@ -104,6 +107,7 @@ class Items
     }
 }
 
+#[atomic]
 class Fields
 {
     private ordered_map<string, Value> $vals;
